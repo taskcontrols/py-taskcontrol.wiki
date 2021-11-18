@@ -5,7 +5,7 @@
 
 
 
-## Detailed Docs
+## Documentation
 
 * [Getting started](https://github.com/taskcontrols/py-taskcontrol/blob/master/docs/users/getting-started.md)
     
