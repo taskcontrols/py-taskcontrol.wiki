@@ -1,12 +1,5 @@
-# taskcontrol
 
-Create named shared / isolated workflow task controls, and run them with respective before/after middlewares. taskcontrols also supports plugins, concurrency, and authentication  
-
-
-<!-- # Feature Details -->
-
-
-# Demo Usage
+# Simple Usage
 
 * Import workflow and Tasks object from workflow module in taskcontrol package
 * Create a Task instance
@@ -22,7 +15,7 @@ Create named shared / isolated workflow task controls, and run them with respect
 * Run the task when needed using `.run(tasks=['taskname'])` invocation
 
 
-## Demo Usage
+## Simple Usage Demo Code
 
 ```python
 
@@ -66,6 +59,4 @@ sparrow.run()
 
 
 ```
-
-## Detailed Usage, Documentation, and Docs
 
