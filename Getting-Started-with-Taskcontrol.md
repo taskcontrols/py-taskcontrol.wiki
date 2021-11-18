@@ -1,5 +1,5 @@
 
-# Simple Usage
+# Usage
 
 * Import workflow and Tasks object from workflow module in taskcontrol package
 * Create a Task instance
