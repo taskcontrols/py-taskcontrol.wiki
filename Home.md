@@ -1,7 +1,7 @@
 
 # TASKCONTROLS WIKI
 
-## Detailed Usage, Documentation
+## Detailed Usage
 
 
 
